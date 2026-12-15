@@ -128,7 +128,7 @@ brink-app/
 └── .env.example
 ```
 
-## Notes for the submission doc
+## Tech used:
 
 - **Google technologies used:** Gemini API, Google AI Studio (key generation + model development), Google Calendar API & Google OAuth (two-way calendar sync), Google Cloud Run (deployment), Cloud Build & Artifact Registry (build pipeline)
 - **Model used:** gemini-2.5-flash by default, configurable via GEMINI_MODEL env var

@@ -75,6 +75,7 @@ export function detectRisks(tasks, calendarEvents = [], now = new Date()) {
   for (const t of active) {
     if (!t.deadline) continue;
     const taskEnd = new Date(t.deadline).getTime();
+    if (taskEnd <= now.getTime()) continue; // overdue: no point warning about clashes
     const taskStart = taskEnd - (t.estimatedMinutes || 30) * 60000;
     const clash = calendarEvents.find((e) => {
       const evStart = new Date(e.start).getTime();
